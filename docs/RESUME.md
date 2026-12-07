@@ -9,7 +9,7 @@
 > impact is claimed, because none was measured.
 
 - **Project:** AI-Powered Threat Detection and Security Monitoring System
-- **Repository:** https://github.com/Akhil-Bade/ai-powered-threat-detection
+- **Repository:** https://github.com/Akhil-DSec/ai-powered-threat-detection
 - **Stack:** Python 3.12.3, scikit-learn 1.5.2, pandas 2.2.3, Streamlit 1.40.1,
   SQLite, matplotlib 3.9.2, pytest 8.3.4
 - **Status:** Working lab system — code, tests, docs, and charts verified Dec 7, 2026

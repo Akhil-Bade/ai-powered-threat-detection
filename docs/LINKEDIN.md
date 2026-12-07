@@ -5,7 +5,7 @@
 > not detect a real incident. No accuracy, detection-rate, or business-impact
 > number appears anywhere in this file, because none was measured.
 
-- **Repository:** https://github.com/Akhil-Bade/ai-powered-threat-detection
+- **Repository:** https://github.com/Akhil-DSec/ai-powered-threat-detection
 - **Built:** December 2026
 - **Stack:** Python, scikit-learn, pandas, Streamlit, SQLite
 
@@ -40,7 +40,7 @@ Copy these fields into LinkedIn → Add project:
 - **Associated with:** Self-directed portfolio project (not an employer)
 - **Start date:** December 2026 — **End date:** December 2026
   (update the end date only if you make further commits)
-- **Project URL:** https://github.com/Akhil-Bade/ai-powered-threat-detection
+- **Project URL:** https://github.com/Akhil-DSec/ai-powered-threat-detection
 - **Description:**
 
 > Built a SIEM-style threat-detection system in Python using synthetic
@@ -115,7 +115,7 @@ you want to include it).
 > on a tiny 6-IP sample. I would rather show honest limits than claim a
 > perfect model.
 >
-> Repo: https://github.com/Akhil-Bade/ai-powered-threat-detection
+> Repo: https://github.com/Akhil-DSec/ai-powered-threat-detection
 >
 > I am transitioning into cybersecurity and looking for SOC / security
 > analyst roles. Feedback from people in the field is very welcome.
@@ -130,7 +130,7 @@ you want to include it).
 > alerts in a Streamlit dashboard. 434-line lab sample → 2 alerts
 > (1 Critical, 1 Medium), 12 pytest tests passing. Full write-up,
 > including what did not work, is in the repo:
-> https://github.com/Akhil-Bade/ai-powered-threat-detection
+> https://github.com/Akhil-DSec/ai-powered-threat-detection
 > #CyberSecurity #Python #SIEM
 
 ## Before you post or add this to LinkedIn
